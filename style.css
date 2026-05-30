@@ -1,0 +1,241 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#333;
+}
+
+/* Encabezado */
+
+header{
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h1{
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Banner */
+
+.banner{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.6),
+    rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.banner h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.banner p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#38bdf8;
+    color:white;
+    padding:14px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+/* Misión y Visión */
+
+.mision-vision{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:80px 10%;
+}
+
+.caja{
+    flex:1;
+    min-width:300px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.caja h2{
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+/* Productos */
+
+.productos{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.productos h2{
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.contenedor-productos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.producto{
+    background:white;
+    width:320px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.producto img{
+    width:100%;
+}
+
+.producto h3{
+    margin:15px 0;
+}
+
+.producto p{
+    padding:0 15px 20px;
+}
+
+/* Ofertas */
+
+.ofertas{
+    background:#0f172a;
+    color:white;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.ofertas h2{
+    margin-bottom:40px;
+}
+
+.contenedor-ofertas{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.oferta{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    width:300px;
+}
+
+/* Contacto */
+
+.contacto{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.contacto h2{
+    margin-bottom:30px;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#0f172a;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e293b;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .banner h2{
+        font-size:38px;
+    }
+}
